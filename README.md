@@ -1,1 +1,1 @@
-# Rag-mdel
+# Rag-model
